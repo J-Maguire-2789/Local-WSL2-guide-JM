@@ -158,6 +158,20 @@ To check it's working properly, create a new cell with the "+" icon, then type "
 
 if so, congratulations! you are now ready to use VS Code!
 
+
+UPDATE 17/10/26:
+VS code updating may throw an error when you reload your notebooks from your mamba environment. Here's how to update your VS code in your WSL2 environments which will fix the error.
+
+STEP 1 (VS CODE UPDATE):
+
+If you get an error that shows "VS CODE SERVER FOR WSL2 CLOSED UNEXPECTEDLY, CHECK WSL TERMINAL FOR MORE DETAILS" with 3 options below being "RETRY, CLOSE WSL WINDOW, or IGNORE", pick close WSL terminal.
+
+Next type "rm -rf ~/.vscode-server" into your base environment in WSL, then verify with "ls -a ~ | grep vscode", if nothing shows you've done it right.
+
+STEP 2 (VS CODE UPDATE):
+
+Now close VS code and return to your base WSL2 environment, type "code ." which will reinstall VS code into WSL.
+
 ----------------------------------------------------------------------------------------------------------------------------------
 
 GPU acceleration for NVIDIA users
