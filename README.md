@@ -237,7 +237,14 @@ python -c "import rapids_singlecell as rsc; print(rsc.__version__)"
 If this returns a version number then you're good to go.
 
 ------------------------------------------------------------------------------------------------------------------------------------
+COMMON BUGS & ERROR MESSAGE(S)
 
+This section exists to highlight common bugs and/or error messages with workarounds or tips, I'll add more as I encounter them as part of my own WSL2 maintenance, but if you find any please open an issue :)
+
+"wsl: Failed to detect nested virtualization support, error: ERROR_INVALID_DATA"
+This error message appears on current WSL2 builds. It looks ominous but provided you're using this guide and you've managed to install everything fine, this error message shouldn't impact the functionality of your WSL2 environment. If you're a NVIDIA user you should run "nvidia-smi" again to verify your GPU pass-through is still working correctly.
+
+------------------------------------------------------------------------------------------------------------------------------------
 CONCLUSION
 
 I hope this guide was helpful, if you have any questions, feel free to message me on LinkedIn (John Maguire) or open an issue on this repository and I'll try to get back to you when I can in between PhD applications and the like. Happy scripting!
