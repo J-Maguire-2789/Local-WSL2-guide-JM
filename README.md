@@ -245,6 +245,7 @@ This section exists to highlight common bugs and/or error messages with workarou
 This error message appears on current WSL2 builds. It looks ominous but provided you're using this guide and you've managed to install everything fine, this error message shouldn't impact the functionality of your WSL2 environment. If you're a NVIDIA user you should run "nvidia-smi" again to verify your GPU pass-through is still working correctly.
 
 2) This isn't a bug to do with this guide, but for NVIDIA users there is currently a major bug with latest drivers (621 branch, particularly 621.14, 621.24, 621.35, 621.40, and 621.47) wherein displaycontainer is writing an absurd amount to your drive (~30gb/hr) which will rapidly degrade whichever storage medium you use (SSD or HDD). For me, I fixed by: 
+
 Press WIN + R and type "services.msc"
 
 Locate "NVIDIA Display container LS" and double click, then stop the process.
